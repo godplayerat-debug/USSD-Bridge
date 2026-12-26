@@ -1,0 +1,7 @@
+android/local.properties
+android/app/build/
+android/.gradle/
+android/.kotlin/
+*.apk
+*.exe
+.wrangler/
